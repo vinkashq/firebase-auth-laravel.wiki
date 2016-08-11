@@ -1,5 +1,3 @@
-## Installation
-
 #### Via Composer Require
 
 You may install by running the `composer require` command in your terminal:
